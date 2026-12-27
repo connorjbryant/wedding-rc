@@ -567,12 +567,12 @@ aside.t-block:nth-child(1)::after {
     color: black;
 }
 
-.accordions__amazon {
+.accordions__special {
     position: relative;
     color: black;
 }
 
-.accordions__amazon::after {
+.accordions__special::after {
     position: absolute;
     top: 0;
     right: 0;
