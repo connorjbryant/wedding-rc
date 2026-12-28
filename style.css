@@ -391,6 +391,11 @@ aside.t-block:nth-child(1)::after {
     margin-bottom: 1rem;
 }
 
+.games__bottom {
+    display: flex;
+    flex-direction: column;
+}
+
 .photo-gallery__options {
     position: relative;
     display: flex;
@@ -498,6 +503,10 @@ aside.t-block:nth-child(1)::after {
 
 .photo-gallery__inner {
     display: none;
+}
+
+.games__bottom .accordions {
+    padding-top: 1rem;
 }
 
 /* Accordions */
